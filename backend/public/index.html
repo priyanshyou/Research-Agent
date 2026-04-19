@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Research Agent</title>
+    <!-- Use Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-elements">
+        <div class="gradient-sphere shape-1"></div>
+        <div class="gradient-sphere shape-2"></div>
+    </div>
+    
+    <div class="container">
+        <header>
+            <h1 class="glow-text">Deep Research</h1>
+            <p class="subtitle">Autonomous AI Agent powered by LangGraph</p>
+        </header>
+
+        <main>
+            <div class="search-box glass-panel">
+                <input type="text" id="queryInput" placeholder="What do you want to research today?" />
+                <button id="searchBtn">
+                    <span class="btn-text">Research</span>
+                </button>
+            </div>
+
+            <div id="loading" class="hidden">
+                <div class="spinner"></div>
+                <p class="loading-text">Agent is searching the web & compiling data...</p>
+            </div>
+
+            <div id="results" class="hidden glass-panel"></div>
+        </main>
+    </div>
+
+    <!-- Include marked for Markdown parsing -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
