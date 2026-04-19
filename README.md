@@ -26,9 +26,3 @@ The project features a full-stack design bridging Python logic with modern web U
    ```
 4. Double-click the `start.bat` file from the root directory. 
    *(This will automatically configure a virtual environment, install dependencies, start the FastAPI server on port 8000, and launch your browser).*
-
-## Demo Video
-*(Insert Link to your Loom / YouTube Unlisted Video here!)*
-
-## Next Steps / Improvements
-*(Add your thoughts on limitations and next steps here for the assignment requirements, e.g., adding memory between sessions, better handling of JS-heavy sites, or moving to a more structured frontend framework when not fighting proxy timeouts).*
